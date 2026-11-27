@@ -49,3 +49,5 @@ A CIE folder is self-contained. To share one test's material, zip that folder.
 
 - A citation is only as good as my check of it. If a page does not match, open an issue.
 - Where a source was unreachable, the book says so. For example, the case facts in the IPR book are not yet verified against court records.
+
+**IF you would like to contribute to this repo, you are always welcomed :)**
