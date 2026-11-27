@@ -1,0 +1,15 @@
+# Personal: test scores, assistant memory and assistant config
+semester_*/performance.md
+memory/
+CLAUDE.md
+.claude/
+
+# Copyrighted textbooks, facilitator slides and university files
+semester_*/resources/
+semester_*/*syllabus*.pdf
+
+# Build and OS clutter
+*.zip
+.DS_Store
+Thumbs.db
+*~
