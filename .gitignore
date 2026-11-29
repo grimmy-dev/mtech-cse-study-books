@@ -6,7 +6,6 @@ CLAUDE.md
 
 # Copyrighted textbooks, facilitator slides and university files
 semester_*/resources/
-semester_*/*syllabus*.pdf
 
 # Build and OS clutter
 *.zip
